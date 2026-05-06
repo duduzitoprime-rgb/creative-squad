@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Creative Squad Contrat</title>
+
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .box {
+      max-width: 700px;
+      margin: auto;
+      background: #1e1e1e;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .abrir {
+      background: #007bff;
+      color: white;
+    }
+
+    .aceitar {
+      background: green;
+      color: white;
+    }
+
+    .recusar {
+      background: red;
+      color: white;
+    }
+
+    #termos {
+      display: none; /* COMEÇA ESCONDIDO */
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    a {
+      color: #00ffcc;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>🚀 Creative Squad Contrat</h1>
+
+  <p>Quer entrar para a Creative Squad?</p>
+
+  <button class="abrir" onclick="abrirTermos()">
+    Ver regras
+  </button>
+
+  <!-- REGRAS -->
+  <div id="termos">
+    <h2>📜 Regras</h2>
+
+    <ul>
+      <li>✔ Respeitar todos os membros</li>
+      <li>✔ Não usar hacks ou trapaças</li>
+      <li>✔ Seguir as regras do grupo</li>
+      <li>✔ Ser criativo e colaborar</li>
+      <li>✔ Não roubar itens de outros membros</li>
+      <li>✔ Não matar membros sem motivo</li>
+      <li>✔ Ajudar em construções e caças</li>
+    </ul>
+
+    <p>
+      ⚠️ A participação é totalmente opcional.  
+      Se você não quiser entrar, tudo bem 👍
+    </p>
+
+    <button class="aceitar" onclick="aceitar()">
+      Quero participar
+    </button>
+
+    <button class="recusar" onclick="recusar()">
+      Não quero participar
+    </button>
+  </div>
+
+  <p id="resposta"></p>
+</div>
+
+<script>
+function abrirTermos() {
+  document.getElementById("termos").style.display = "block";
+}
+
+function aceitar() {
+  document.getElementById("resposta").innerHTML =
+  "🎉 Parabéns! Você decidiu participar da Creative Squad!<br><br>" +
+  "Entre em contato pelo WhatsApp:<br><br>" +
+  "<a href='https://wa.me/5561982266053?text=Olá, quero entrar na Creative Squad!' target='_blank'>📱 Falar no WhatsApp</a>";
+}
+
+function recusar() {
+  document.getElementById("resposta").innerText =
+  "👍 Sem problemas! Você pode fechar a página quando quiser.";
+}
+</script>
+
+</body>
+</html>
